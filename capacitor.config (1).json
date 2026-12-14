@@ -1,0 +1,7 @@
+{
+  "appId": "com.yomna.todolist",
+  "appName": "To Do List",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "backgroundColor": "#faf7ff" }
+}
